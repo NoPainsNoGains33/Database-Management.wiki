@@ -1,6 +1,6 @@
 # Design of CS5200 Spring2020 Group Project
 
-#Team：Ke Sun, Yifan Bao, Yushen Ni
+# Team：Ke Sun, Yifan Bao, Yushen Ni
 ## Note
 ### Because none of our team members had any front-end programming experience, our page had some defects and bugs. But in terms of the back-end code, we implemented all the project requirements, including CRUD of Users and Domains. At the same time, we also established all kinds of relationships between tables. To make sure that everything can work well with the front-end, we used POSTMAN to test all of the code of the back-end and recorded in another YouTube video.
 
